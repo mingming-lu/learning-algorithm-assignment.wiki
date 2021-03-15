@@ -39,6 +39,7 @@ def bfs(node):
 - [ ] permutations II (0)
 - [ ] minimum depth of binary tree (0)
 - [ ] serialize and deserialize binary tree (0)
+- [x] intersection of two arrays ii (0)
 
 
 ---
