@@ -1,6 +1,11 @@
 ### 听课感想
-#### DFS
-模版
+#### 递归
+重复性
+
+#### 分治、回溯
+本质是递归
+
+#### DFS模版
 ```py3
 def dfs(node, visited):
     if node in visited:
@@ -13,7 +18,7 @@ def dfs(node, visited):
 visited = set()
 dfs(root, visited)
 ```
-#### BFS
+#### BFS模版
 ```py3
 def bfs(node):
     visited = set()
@@ -29,6 +34,11 @@ def bfs(node):
 ### 刷题记录
 #### 03/15
 - [x] n-ary tree level order traversal (1)
+- [ ] invert binary tree (0)
+- [ ] combinations (0)
+- [ ] permutations II (0)
+- [ ] minimum depth of binary tree (0)
+- [ ] serialize and deserialize binary tree (0)
 
 
 ---
