@@ -34,6 +34,8 @@ def bfs(node):
 ### 刷题记录
 #### 03/15
 - [x] n-ary tree level order traversal (1)
+  - [x] DFS
+  - [x] BFS
 - [ ] invert binary tree (0)
 - [ ] combinations (0)
 - [ ] permutations II (0)
