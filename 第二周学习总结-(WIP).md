@@ -79,5 +79,8 @@ def bfs(node):
 
 ### 回顾
 #### Keep
+- 愈发熟悉python各种库和语法糖的用法
+- 更加熟练地运用递归
+
 #### Problem
 #### Try
