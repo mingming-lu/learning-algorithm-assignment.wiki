@@ -30,6 +30,15 @@ def bfs(node):
         level = [child for node in level for child in node.children]
 ```
 
+#### Bayer-Moore voting
+求解majority elements：
+数组中的数分为两种
+- 出现次数超过一半 --> 记为 `+`
+- 出现次数不超过一半 --> 记为 `-`
+
+所以数组改写可以改写为`[+, +, +, ... -, -]`
+最终正负抵消，剩下的为超过一半的数字
+
 ---
 
 ### 刷题记录
@@ -52,10 +61,11 @@ def bfs(node):
   - [ ] 牛顿迭代法
 - [ ] Pow(x, n) (0)
 - [ ] permutations II (0)
-- [ ] sliding window maximum (1)
-- [ ] n-queen (0)
-- [ ] majority element (0)
-- [ ] letter combinations of a phone number (0)
+- [x] sliding window maximum (1) - 1小时
+- [x] n-queen (0) - 1小时30分
+- [x] majority element (0) - 30分钟
+  - 巧妙解法: Bayer-Moore voting
+- [x] letter combinations of a phone number (0) - 8分钟
 
 #### 03/17
 - [ ] best time to buy and sell stock ii (0)
