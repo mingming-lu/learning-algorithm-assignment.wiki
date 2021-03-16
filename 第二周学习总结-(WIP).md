@@ -59,7 +59,7 @@ def bfs(node):
 - [ ] sqrt (0)
   - [ ] 二分法
   - [ ] 牛顿迭代法
-- [ ] Pow(x, n) (0)
+- [x] Pow(x, n) (0) - 10 分钟
 - [ ] permutations II (0)
 - [x] sliding window maximum (1) - 1小时
 - [x] n-queen (0) - 1小时30分
