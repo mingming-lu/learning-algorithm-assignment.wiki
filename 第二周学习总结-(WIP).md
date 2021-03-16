@@ -4,6 +4,10 @@
 
 #### 分治、回溯
 本质是递归
+##### 分治模版
+```py
+# TODO
+```
 
 #### DFS模版
 ```py3
@@ -40,13 +44,26 @@ def bfs(node):
   - [x] BFS
 - [x] invert binary tree (0) - 3分钟
 - [x] combinations (0) - 45分钟
-- [ ] permutations II (0)
+- [ ] permutations II (0) - 做题+看解析花了25分钟，没能完全理解，明天继续
 - [x] minimum depth of binary tree (0) - 20分钟
 - [x] serialize and deserialize binary tree (0) - 45分钟
 - [x] intersection of two arrays ii (0)
 
 #### 03/16
-- [ ] sqrt
+- [ ] sqrt (0)
+- [ ] Pow(x, n) (0)
+- [ ] permutations II (0)
+- [ ] sliding window maximum (1)
+- [ ] n-queen (0)
+- [ ] majority element (0)
+- [ ] letter combinations of a phone number (0)
+
+#### 03/17
+- [ ] best time to buy and sell stock ii (0)
+- [ ] generate parentheses (0)
+- [ ] number of islands (1)
+- [ ] 3 sum (1)
+- [ ] search in rotated sorted array (0)
 
 
 ---
