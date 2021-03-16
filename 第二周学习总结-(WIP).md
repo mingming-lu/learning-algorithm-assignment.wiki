@@ -56,7 +56,7 @@ def bfs(node):
 - [x] intersection of two arrays ii (0)
 
 #### 03/16
-- [x] sqrt (0)
+- [x] sqrt (0) - 36分钟
   - [x] 二分法
   - [x] 牛顿迭代法
 - [x] Pow(x, n) (0) - 10 分钟
