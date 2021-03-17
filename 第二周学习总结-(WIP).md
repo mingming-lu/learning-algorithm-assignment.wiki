@@ -68,7 +68,6 @@ def bfs(node):
 - [x] letter combinations of a phone number (0) - 8分钟
 
 #### 03/17
-- [ ] best time to buy and sell stock ii (0)
 - [x] generate parentheses (0) - 11分钟
 - [x] number of islands (1) - 10分钟
 - [x] 3 sum (1) - 40分钟
@@ -76,6 +75,15 @@ def bfs(node):
 - [x] remove outermost parentheses (0) - 41分钟
 - [ ] lowest-common-ancestor-of-a-binary-tree (0)
 
+#### 03/18
+- [ ] combinations (1)
+- [ ] permutions (0)
+- [ ] permutations II (0)
+
+#### 03/19
+- [ ] best time to buy and sell stock ii (0)
+- [ ] assign cookies (0)
+- [ ] lemonade change (0)
 
 ---
 
