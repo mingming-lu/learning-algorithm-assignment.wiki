@@ -69,10 +69,12 @@ def bfs(node):
 
 #### 03/17
 - [ ] best time to buy and sell stock ii (0)
-- [ ] generate parentheses (0)
-- [ ] number of islands (1)
-- [ ] 3 sum (1)
+- [x] generate parentheses (0) - 11分钟
+- [x] number of islands (1) - 10分钟
+- [x] 3 sum (1) - 40分钟
 - [ ] search in rotated sorted array (0)
+- [x] remove outermost parentheses (0) - 41分钟
+- [ ] lowest-common-ancestor-of-a-binary-tree (0)
 
 
 ---
