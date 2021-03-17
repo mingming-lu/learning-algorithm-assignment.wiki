@@ -73,7 +73,7 @@ def bfs(node):
 - [x] 3 sum (1) - 40分钟
 - [ ] search in rotated sorted array (0)
 - [x] remove outermost parentheses (0) - 41分钟
-- [ ] lowest-common-ancestor-of-a-binary-tree (0)
+- [ ] lowest common ancestor of a binary-tree (0)
 
 #### 03/18
 - [ ] combinations (1)
