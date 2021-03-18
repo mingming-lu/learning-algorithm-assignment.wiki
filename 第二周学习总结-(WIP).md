@@ -73,17 +73,32 @@ def bfs(node):
 - [x] 3 sum (1) - 40分钟
 - [ ] search in rotated sorted array (0)
 - [x] remove outermost parentheses (0) - 41分钟
-- [ ] lowest common ancestor of a binary-tree (0)
+- [ ] lowest common ancestor of a binary tree (0)
 
 #### 03/18
-- [ ] combinations (1)
-- [ ] permutions (0)
-- [ ] permutations II (0)
+- [x] fizz buzz (0) - 2分钟
+- [x] combinations (1) - 23分钟
+- [x] permutations (0) - 5分钟
+- [x] permutations II (0) - 30分钟
+- [x] invert binary tree (1) - 1分钟
+- [x] n-ary tree level order traversal (2) - 20分钟
+- [x] n-queen (1) - 45分钟
+- [x] intersection of two arrays ii (1) - 2分钟
+- [x] move zeros (2) - 15分钟
+- [x] top K frequent elements (1) - 6分钟
 
 #### 03/19
 - [ ] best time to buy and sell stock ii (0)
 - [ ] assign cookies (0)
 - [ ] lemonade change (0)
+- [ ] subsets (0)
+- [ ] swap nodes in pairs (2)
+- [ ] min stack (1)
+
+#### 03/20
+- [ ] remove duplicates from sorted array (2)
+- [ ] move zeros (2)
+- [ ] lowest common ancestor of a binary tree (0)
 
 ---
 
