@@ -96,12 +96,18 @@ def bfs(node):
 - [x] min stack (1) - 6分钟
 - [x] add digits (0) - 8分钟
   - digital root
+- [x] majority element (1) - 3分钟
+- [x] Pow(x, n) (1) - 3分钟
+  - 注意指数有可能小于0
+- [x] lowest common ancestor of a binary tree (0) - 34分钟
 
 #### 03/20
 - [ ] remove duplicates from sorted array (2)
 - [ ] move zeros (2)
-- [ ] lowest common ancestor of a binary tree (0)
 - [ ] search in rotated sorted array (0)
+- [ ] lowest common ancestor of a binary tree (1)
+- [ ] n queen (2)
+- [ ] word ladder (0)
 
 ---
 
