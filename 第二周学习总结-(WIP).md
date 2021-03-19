@@ -88,12 +88,14 @@ def bfs(node):
 - [x] top K frequent elements (1) - 6分钟
 
 #### 03/19
-- [ ] best time to buy and sell stock ii (0)
-- [ ] assign cookies (0)
-- [ ] lemonade change (0)
-- [ ] subsets (0)
-- [ ] swap nodes in pairs (2)
-- [ ] min stack (1)
+- [x] best time to buy and sell stock ii (0) - 3分钟
+- [x] assign cookies (0) - 13分钟
+- [x] lemonade change (0) - 56分钟
+- [x] subsets (0) - 8分钟
+- [x] swap nodes in pairs (2) - 2分钟
+- [x] min stack (1) - 6分钟
+- [x] add digits (0) - 8分钟
+  - digital root
 
 #### 03/20
 - [ ] remove duplicates from sorted array (2)
