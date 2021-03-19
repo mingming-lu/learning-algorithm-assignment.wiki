@@ -101,6 +101,7 @@ def bfs(node):
 - [ ] remove duplicates from sorted array (2)
 - [ ] move zeros (2)
 - [ ] lowest common ancestor of a binary tree (0)
+- [ ] search in rotated sorted array (0)
 
 ---
 
