@@ -102,9 +102,8 @@ def bfs(node):
 - [x] lowest common ancestor of a binary tree (0) - 34分钟
 
 #### 03/20
-- [ ] remove duplicates from sorted array (2)
-- [ ] move zeros (2)
-- [ ] search in rotated sorted array (0)
+- [x] remove duplicates from sorted array (2) - 3分钟
+- [x] search in rotated sorted array (0) - 41分钟
 - [ ] lowest common ancestor of a binary tree (1)
 - [ ] n queen (2)
 - [ ] word ladder (0)
